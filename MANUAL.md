@@ -65,9 +65,9 @@ will ask you to confirm (right-click → Open) the first time.
 
 ### From source (developers)
 
-miniset is GPL-3.0; the corresponding source is available on request (open an
-issue in the releases repository). A source checkout runs the same server
-without the app wrapper:
+miniset is proprietary software, licensed and not sold; each installer package
+carries the full source of the app it installs. A source checkout runs the same
+server without the app wrapper:
 
 ```sh
 npm run install-remote   # copy the Remote Script (re-run after script changes)
