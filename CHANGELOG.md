@@ -138,7 +138,7 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## 2.5.1 — 2026-10-14
 
-- Licensed miniset under GPL-3.0-only.
+- Licence: copyleft at that time.
 - Fixed mixer fader grabs: relative drag, no press-jump, live echoes.
 - README gained UI screenshots.
 
