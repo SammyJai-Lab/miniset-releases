@@ -13,7 +13,7 @@
   <a href="https://github.com/SammyJai-Lab/miniset-releases/releases/latest"><img src="https://img.shields.io/badge/version-2.7.0-blue?style=flat-square" alt="version 2.7.0"></a>
   <img src="https://img.shields.io/badge/macOS-13%2B-lightgrey?style=flat-square&logo=apple&logoColor=white" alt="macOS 13+">
   <img src="https://img.shields.io/badge/Ableton%20Live-12-black?style=flat-square&logo=abletonlive&logoColor=white" alt="Ableton Live 12">
-  <img src="https://img.shields.io/badge/license-GPL--3.0--only-blue?style=flat-square" alt="GPL-3.0-only">
+  <img src="https://img.shields.io/badge/license-Proprietary-orange?style=flat-square" alt="Proprietary licence">
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square" alt="zero dependencies">
   <img src="https://img.shields.io/badge/tests-passing-brightgreen?style=flat-square" alt="tests passing">
 </p>
@@ -24,9 +24,10 @@
   <a href="MANUAL.md"><img src="https://img.shields.io/badge/Read%20the-manual-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the manual"></a>
 </p>
 
-> **This repository is the download site.** It holds release binaries only — the macOS
-> installer and the uninstaller — and the application's *Settings → App update* card
-> reads the latest release from here. The source code is maintained privately.
+> **This repository is the download site.** It holds the macOS installer and the
+> uninstaller, and the application's *Settings → App update* card reads the latest
+> release from here. Each installer package carries the full source of the app it
+> installs.
 
 ---
 
@@ -104,7 +105,7 @@ the release notes when it happens).
 - 📖 **[MANUAL.md](MANUAL.md)** — the full user guide: notation, mixer, scenes, patches, OSC, troubleshooting
 - 📝 **[CHANGELOG.md](CHANGELOG.md)** — what changed in each release
 - ⌨️ **Notation cheat sheet** — built into the app at `#/notation`
-- ⚖️ **[LICENSE](LICENSE)** — GPL-3.0-only
+- ⚖️ **[LICENSE](LICENSE)** — proprietary licence (licensed, not sold)
 
 ## Release history
 
@@ -112,7 +113,7 @@ the release notes when it happens).
 |---|---|---|
 | **[2.7.0](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.7.0)** | 2026-11-26 | In-app updater; one-click Live mode (Do Not Disturb + keep-awake) |
 | [2.6.0](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.6.0) | 2026-11-05 | Concert-program setlist printing; correct version reporting; tooling hardening |
-| [2.5.1](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.5.1) | 2026-10-14 | GPL-3.0 licensing; mixer fader grab fixes; README screenshots |
+| [2.5.1](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.5.1) | 2026-10-14 | Copyleft licensing at the time; mixer fader grab fixes; README screenshots |
 | [2.5.0](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.5.0) | 2026-10-12 | Mixer scenes, config backups, standalone hidden-member groups |
 | [2.4.0](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.4.0) | 2026-10-12 | Mixer dB readouts match Live exactly; Apple-style UI redesign |
 | [2.3.0](https://github.com/SammyJai-Lab/miniset-releases/releases/tag/v2.3.0) | 2026-10-08 | System view, branding, mixer multi-select |
@@ -124,11 +125,17 @@ the release notes when it happens).
 Every release carries two files: `miniset-<version>.pkg` (installer) and
 `Uninstall.miniset.pkg`.
 
-## License & source
+## License
 
-miniset is released under **GPL-3.0-only**. This repository distributes the built
-application; the corresponding source is available on request — open an issue here.
-Redistribution and modification are welcome under the same license.
+miniset is proprietary software: licensed, not sold. Copyright © 2026 Samuel Lee,
+all rights reserved. Each version is supplied for evaluation under a 7-day trial;
+when the trial ends, continued use requires a licence. The software may not be
+redistributed or resold, and comes with no warranty. The full notice is
+[LICENSE](LICENSE).
+
+Versions 2.5.1 to 2.7.0 were published under GPL-3.0; copies obtained then keep the
+terms they shipped with. That text is kept as
+[LICENSE-GPL-3.0-published-versions.txt](LICENSE-GPL-3.0-published-versions.txt).
 
 <p align="center">
   <em>Built by Lazy Perfectionist Studios.</em>
